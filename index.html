@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>E-mail confirmé · Apexa</title>
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --fond:#0C0D12; --surface:#151720; --bord:#2A2E3D; --texte:#E8EAF0; --doux:#9AA3B5; --violet:#8A4DFF; --violet-clair:#B794FF; --bouton:#7A3DF0; --alerte:#F0B429; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { background: radial-gradient(900px 500px at 50% -10%, #2a1760 0%, transparent 60%), var(--fond); color: var(--texte);
+    font: 16px/1.5 -apple-system, "Segoe UI", system-ui, sans-serif; display: grid; place-items: center; padding: 24px; }
+  main { width: 100%; max-width: 460px; background: var(--surface); border: 1px solid var(--bord); border-radius: 20px; padding: 40px 32px 32px; text-align: center;
+    box-shadow: 0 30px 80px #0008; animation: monte .6s cubic-bezier(.2,.8,.2,1) both; }
+  .marque { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 28px; }
+  .marque img { width: 36px; height: 36px; border-radius: 9px; }
+  .marque span { font-weight: 700; letter-spacing: .28em; font-size: 15px; }
+  svg.sceau { width: 116px; height: 116px; display: block; margin: 0 auto 20px; overflow: visible; }
+  .anneau { fill: none; stroke: var(--violet); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 327; stroke-dashoffset: 327; transform: rotate(-90deg); transform-origin: 50% 50%; animation: trace .9s .15s cubic-bezier(.65,0,.35,1) forwards; }
+  .coche { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 70; stroke-dashoffset: 70; animation: trace .5s .95s ease-out forwards; }
+  .disque { fill: var(--bouton); transform-origin: 50% 50%; transform: scale(0); animation: pop .45s .85s cubic-bezier(.3,1.6,.5,1) forwards; }
+  .halo { fill: none; stroke: var(--violet); stroke-width: 2; opacity: 0; transform-origin: 50% 50%; animation: onde 1.2s 1s ease-out forwards; }
+  h1 { font-size: 26px; margin: 0 0 8px; letter-spacing: -.01em; opacity: 0; animation: apparait .5s 1.1s forwards; }
+  p { margin: 0; color: var(--doux); opacity: 0; animation: apparait .5s 1.25s forwards; }
+  .etat { margin-top: 26px; min-height: 52px; opacity: 0; animation: apparait .5s 1.4s forwards; }
+  .barre { height: 4px; border-radius: 4px; background: var(--bord); overflow: hidden; margin: 0 auto 12px; max-width: 260px; }
+  .barre i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--violet), var(--violet-clair)); animation: charge 2.4s 1.5s linear forwards; }
+  .petit { font-size: 14px; color: var(--doux); }
+  a.bouton { display: inline-block; margin-top: 4px; background: var(--bouton); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 26px; border-radius: 12px; }
+  a.bouton:hover { background: #8a52f5; } a.bouton:focus-visible { outline: 2px solid var(--violet-clair); outline-offset: 3px; }
+  .erreur .anneau { stroke: var(--alerte); } .erreur .disque { fill: #3a2d0a; } .erreur .coche { stroke: var(--alerte); }
+  @keyframes trace { to { stroke-dashoffset: 0; } } @keyframes pop { to { transform: scale(1); } }
+  @keyframes onde { 0% { opacity: .7; transform: scale(.9); } 100% { opacity: 0; transform: scale(1.5); } }
+  @keyframes apparait { to { opacity: 1; } } @keyframes monte { from { opacity: 0; transform: translateY(14px); } }
+  @keyframes charge { to { width: 100%; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; } }
+</style>
+</head>
+<body>
+<main id="carte">
+  <div class="marque"><img src="logo.png" alt=""><span>APEXA</span></div>
+  <svg class="sceau" viewBox="0 0 116 116" aria-hidden="true">
+    <circle class="halo" cx="58" cy="58" r="52"/><circle class="disque" cx="58" cy="58" r="46"/><circle class="anneau" cx="58" cy="58" r="52"/>
+    <path id="signe" class="coche" d="M38 60 L53 75 L79 44"/>
+  </svg>
+  <h1 id="titre">E-mail confirmé</h1>
+  <p id="texte">Ton compte Apexa est activé.</p>
+  <div class="etat" id="etat" role="status" aria-live="polite">
+    <div class="barre"><i></i></div>
+    <div class="petit">Ouverture d'Apexa…</div>
+  </div>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), h = new URLSearchParams(location.hash.replace(/^#/, ''));
+  var code = q.get('code'), err = q.get('error_description') || h.get('error_description') || q.get('error') || h.get('error');
+  var $ = function (id) { return document.getElementById(id); };
+  // Le code est effacé de la barre d'adresse tout de suite, puis ne sert qu'à ouvrir l'application.
+  history.replaceState(null, '', location.pathname);
+
+  function bouton(lien) {
+    var etat = $('etat'); etat.textContent = '';
+    var a = document.createElement('a'); a.className = 'bouton'; a.href = lien; a.textContent = "Ouvrir Apexa"; etat.appendChild(a);
+    var p = document.createElement('div'); p.className = 'petit'; p.style.marginTop = '12px';
+    p.textContent = "Si rien ne s'ouvre, lance Apexa à la main et connecte-toi : ton e-mail est bien confirmé.";
+    etat.appendChild(p);
+  }
+
+  if (err) {
+    $('carte').className = 'erreur';
+    $('signe').setAttribute('d', 'M58 38 L58 62 M58 76 L58 77');
+    $('titre').textContent = 'Lien expiré ou déjà utilisé';
+    $('texte').textContent = "Retourne dans Apexa et connecte-toi : si ton e-mail est déjà confirmé, tout est prêt.";
+    $('etat').textContent = ''; return;
+  }
+  if (code && /^[A-Za-z0-9._~-]{8,300}$/.test(code)) {
+    var lien = 'apexa://auth?code=' + encodeURIComponent(code);
+    setTimeout(function () { location.href = lien; bouton(lien); }, 3900);
+  } else {
+    $('etat').textContent = ''; $('texte').textContent = "Ton compte Apexa est activé : retourne dans l'application et connecte-toi.";
+  }
+})();
+</script>
+</body>
+</html>

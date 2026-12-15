@@ -1,5 +1,6 @@
 {
-  "version": "0.1.1",
-  "url": "https://github.com/Matnel9/apexa/releases/latest",
-  "notes": "Courbes de télémétrie corrigées, chronos au format 1:23.735."
+  "version": "0.1.4",
+  "url": "https://github.com/Matnel9/apexa-web/releases/download/v0.1.4/Apexa.Setup.0.1.4.exe",
+  "sha256": "1384277560216fbc0de918bf41a8df61645d77cb387a151e711e1d07af8f507d",
+  "notes": "Nouveau diagnostic pilotage / réglage avec preuves et confiance, et import de plusieurs fichiers de télémétrie pour une même session."
 }

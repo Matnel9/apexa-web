@@ -1,6 +1,10 @@
 {
-  "version": "0.1.4",
-  "url": "https://github.com/Matnel9/apexa-web/releases/download/v0.1.4/Apexa.Setup.0.1.4.exe",
-  "sha256": "1384277560216fbc0de918bf41a8df61645d77cb387a151e711e1d07af8f507d",
-  "notes": "Nouveau diagnostic pilotage / réglage avec preuves et confiance, et import de plusieurs fichiers de télémétrie pour une même session."
+  "version": "0.1.5",
+  "url": "https://github.com/Matnel9/apexa-web/releases/download/v0.1.5/Apexa.Setup.0.1.5.exe",
+  "sha256": "48b5ca24a6c02d07659bafe8f812fda0399da7d2c856e5a5df34f6cdeefd197b",
+  "notes": "Mise à jour obligatoire aussi sur Mac.",
+  "mac": {
+    "url": "https://github.com/Matnel9/apexa-web/releases/download/v0.1.5/Apexa-0.1.5-mac.zip",
+    "sha256": "761189587d4d925b5d16a382aecbd0670a8fc01be9f5668ae95d70ee57b805ee"
+  }
 }

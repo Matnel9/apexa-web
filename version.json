@@ -1,10 +1,10 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.0/Apexa.Setup.1.0.0.exe",
-  "sha256": "1efc9202c1d496b206527e5be84fe6ae3d0fadefd7a509ab49c47707c45fc2f2",
-  "notes": "Apexa 1.0 : tours valides et écart exact entre deux tours, secteurs officiels du jeu et tour idéal, import et comparaison de plusieurs setups (valeurs du jeu, crans à faire), diagnostic plus fiable (entrée brute des pédales, seuils mesurés sur de vrais fichiers), mise à jour Windows et Mac.",
+  "version": "1.0.1",
+  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.1/Apexa.Setup.1.0.1.exe",
+  "sha256": "29313cceb82b2c7ea14571c13b6bc7a1d0a7d8b7a6c4bf936386f44bf2ed87c2",
+  "notes": "IA : nouveau champ « URL de base » dans les paramètres pour utiliser une passerelle compatible Claude.",
   "mac": {
-    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.0/Apexa-1.0.0-mac.zip",
-    "sha256": "b1ba6a509fd2fe1cc7180aa3fb3611e63422d54e30d98642f0bbf326bf9b0163"
+    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.1/Apexa-1.0.1-mac.zip",
+    "sha256": "b5644d0b0d40fe02b516856dcce52c9480da59412210cf57bda98154e36738ce"
   }
 }

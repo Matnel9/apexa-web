@@ -1,10 +1,10 @@
 {
-  "version": "1.0.8",
-  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.8/Apexa.Setup.1.0.8.exe",
-  "sha256": "92a5447666b464a218c64f2f028747d321786bc122993514c6e1e6446597f4e3",
-  "notes": "Ma voiture : le setup importé s'affiche directement comme dans le jeu (pages Général, Aéro, Suspension…, valeurs et effet de chaque réglage). Le tableau brut reste disponible dans un volet repliable.",
+  "version": "1.0.9",
+  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.9/Apexa.Setup.1.0.9.exe",
+  "sha256": "1a5903ffe81c72c54188c50d7607d99bf8df72d2f2693dbe548a7e9d3b504a5b",
+  "notes": "IA : corrige le message « l'IA a réfléchi trop longtemps » sur les questions détaillées (réflexion interne désactivée, délai porté à 120 s).",
   "mac": {
-    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.8/Apexa-1.0.8-mac.zip",
-    "sha256": "569ff1ade14d093a396d7c34f18ba1e84ef5144d010dcc7caf0dff13af8589a0"
+    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.9/Apexa-1.0.9-mac.zip",
+    "sha256": "c19c16d64207cbdb656a9a380c94dd878538a4ed2682189b38a584cc8ae0c8c6"
   }
 }

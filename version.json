@@ -1,10 +1,10 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.7/Apexa.Setup.1.0.7.exe",
-  "sha256": "5e5e16c068bf2a89983d841b84cbed82c29fa99602de61b9224ac1e4a1782a62",
-  "notes": "Correction : frein et accélérateur sont toujours affichés de 0 à 100 % de la pédale (plus de valeurs absurdes type 600 %).",
+  "version": "1.0.8",
+  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.8/Apexa.Setup.1.0.8.exe",
+  "sha256": "92a5447666b464a218c64f2f028747d321786bc122993514c6e1e6446597f4e3",
+  "notes": "Ma voiture : le setup importé s'affiche directement comme dans le jeu (pages Général, Aéro, Suspension…, valeurs et effet de chaque réglage). Le tableau brut reste disponible dans un volet repliable.",
   "mac": {
-    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.7/Apexa-1.0.7-mac.zip",
-    "sha256": "3fe8eb90fb6acd23388e3f33ebd1e3210f004e025447637a0d1399d67049759c"
+    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.8/Apexa-1.0.8-mac.zip",
+    "sha256": "569ff1ade14d093a396d7c34f18ba1e84ef5144d010dcc7caf0dff13af8589a0"
   }
 }

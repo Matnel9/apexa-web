@@ -1,10 +1,10 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.3/Apexa.Setup.1.0.3.exe",
-  "sha256": "f02feba87e817c1be6f6b0872580cfbdecc3137f4f0a2e1f3a3888667503b6b6",
-  "notes": "IA : fin des « réponses vides » (le modèle a maintenant assez de place pour réfléchir puis répondre) et messages plus clairs.",
+  "version": "1.0.4",
+  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.4/Apexa.Setup.1.0.4.exe",
+  "sha256": "aa2fe2fce65fb3778af3c47e639b96ba2ae658a2d6d288755991c0a563e4e306",
+  "notes": "Télémétrie : lecture complète du fichier. Les 61 canaux et 40 événements du jeu sont maintenant lus (y compris par roue), rangés par catégorie, avec un badge de fiabilité et des contrôles de cohérence. Coche un canal pour le tracer sur le tour.",
   "mac": {
-    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.3/Apexa-1.0.3-mac.zip",
-    "sha256": "9c826c63c0ec6e0511c7fed504c8ab5be423b40317e6ef781b9f27b25956e1d6"
+    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.4/Apexa-1.0.4-mac.zip",
+    "sha256": "9569590e63422494f480392c62b41c9ece2209e2c6f6af8caaaefaa7b7402182"
   }
 }

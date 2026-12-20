@@ -1,10 +1,10 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.1/Apexa.Setup.1.0.1.exe",
-  "sha256": "29313cceb82b2c7ea14571c13b6bc7a1d0a7d8b7a6c4bf936386f44bf2ed87c2",
-  "notes": "IA : nouveau champ « URL de base » dans les paramètres pour utiliser une passerelle compatible Claude.",
+  "version": "1.0.2",
+  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.2/Apexa.Setup.1.0.2.exe",
+  "sha256": "29d4bb8f26a0d059310b3223460392c68bd5600f1f374681de1f172de9590388",
+  "notes": "IA : message d'erreur plus clair quand la clé est refusée (il indique maintenant la raison donnée par le serveur et la bonne page) et clé nettoyée des espaces.",
   "mac": {
-    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.1/Apexa-1.0.1-mac.zip",
-    "sha256": "b5644d0b0d40fe02b516856dcce52c9480da59412210cf57bda98154e36738ce"
+    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.2/Apexa-1.0.2-mac.zip",
+    "sha256": "8187ee609e55d57ed256a793ed2f1d729ebd7d101d07c6d2a2a8e5bfd5dc3f82"
   }
 }

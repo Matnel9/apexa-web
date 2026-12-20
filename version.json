@@ -1,10 +1,10 @@
 {
-  "version": "1.0.4",
-  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.4/Apexa.Setup.1.0.4.exe",
-  "sha256": "aa2fe2fce65fb3778af3c47e639b96ba2ae658a2d6d288755991c0a563e4e306",
-  "notes": "Télémétrie : lecture complète du fichier. Les 61 canaux et 40 événements du jeu sont maintenant lus (y compris par roue), rangés par catégorie, avec un badge de fiabilité et des contrôles de cohérence. Coche un canal pour le tracer sur le tour.",
+  "version": "1.0.5",
+  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.5/Apexa.Setup.1.0.5.exe",
+  "sha256": "3cdca6c1aec3474d1fcaf871dcacaf0c1d284f1c90296f375ade8f96e239cb53",
+  "notes": "Setup : affichage comme le menu du jeu. Bouton « Voir comme dans le jeu » : une page par onglet (Général, Aérodynamique, Suspension, Commandes, Moteur, Transmission, Roues), les réglages modifiables en évidence, et pour chacun à quoi il sert (plus haut / plus bas). Explications issues de principes généraux, à vérifier sur la piste.",
   "mac": {
-    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.4/Apexa-1.0.4-mac.zip",
-    "sha256": "9569590e63422494f480392c62b41c9ece2209e2c6f6af8caaaefaa7b7402182"
+    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.5/Apexa-1.0.5-mac.zip",
+    "sha256": "67591e0468401477e3f30e886c6a1ba3f27078df862862aefce3703b954ecc0a"
   }
 }

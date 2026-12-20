@@ -1,10 +1,10 @@
 {
-  "version": "1.0.5",
-  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.5/Apexa.Setup.1.0.5.exe",
-  "sha256": "3cdca6c1aec3474d1fcaf871dcacaf0c1d284f1c90296f375ade8f96e239cb53",
-  "notes": "Setup : affichage comme le menu du jeu. Bouton « Voir comme dans le jeu » : une page par onglet (Général, Aérodynamique, Suspension, Commandes, Moteur, Transmission, Roues), les réglages modifiables en évidence, et pour chacun à quoi il sert (plus haut / plus bas). Explications issues de principes généraux, à vérifier sur la piste.",
+  "version": "1.0.6",
+  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.6/Apexa.Setup.1.0.6.exe",
+  "sha256": "224ba6a88417e6f6a994ed15b977037e59727edcba95b63fa2315a0065bcd0f2",
+  "notes": "Freinage : nouvelle carte Analyse du freinage (répartition réelle, ABS, relâchement, températures des disques, avec le pourquoi et une piste à tester). Les courbes frein et gaz montrent maintenant la pédale du pilote. Seuils indicatifs, signalés comme tels.",
   "mac": {
-    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.5/Apexa-1.0.5-mac.zip",
-    "sha256": "67591e0468401477e3f30e886c6a1ba3f27078df862862aefce3703b954ecc0a"
+    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.6/Apexa-1.0.6-mac.zip",
+    "sha256": "f9f3cd198322aa3571394fe9a860e92a95d6bf4b401f97a2b9f0ad0b7c65ff04"
   }
 }

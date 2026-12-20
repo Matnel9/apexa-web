@@ -1,10 +1,10 @@
 {
-  "version": "1.0.2",
-  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.2/Apexa.Setup.1.0.2.exe",
-  "sha256": "29d4bb8f26a0d059310b3223460392c68bd5600f1f374681de1f172de9590388",
-  "notes": "IA : message d'erreur plus clair quand la clé est refusée (il indique maintenant la raison donnée par le serveur et la bonne page) et clé nettoyée des espaces.",
+  "version": "1.0.3",
+  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.3/Apexa.Setup.1.0.3.exe",
+  "sha256": "f02feba87e817c1be6f6b0872580cfbdecc3137f4f0a2e1f3a3888667503b6b6",
+  "notes": "IA : fin des « réponses vides » (le modèle a maintenant assez de place pour réfléchir puis répondre) et messages plus clairs.",
   "mac": {
-    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.2/Apexa-1.0.2-mac.zip",
-    "sha256": "8187ee609e55d57ed256a793ed2f1d729ebd7d101d07c6d2a2a8e5bfd5dc3f82"
+    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.3/Apexa-1.0.3-mac.zip",
+    "sha256": "9c826c63c0ec6e0511c7fed504c8ab5be423b40317e6ef781b9f27b25956e1d6"
   }
 }

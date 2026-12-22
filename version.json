@@ -1,10 +1,10 @@
 {
-  "version": "1.0.9",
-  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.9/Apexa.Setup.1.0.9.exe",
-  "sha256": "1a5903ffe81c72c54188c50d7607d99bf8df72d2f2693dbe548a7e9d3b504a5b",
-  "notes": "IA : corrige le message « l'IA a réfléchi trop longtemps » sur les questions détaillées (réflexion interne désactivée, délai porté à 120 s).",
+  "version": "1.1.0",
+  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.1.0/Apexa.Setup.1.1.0.exe",
+  "sha256": "2b9a7a32fc828c32e38f6b7a6ea8d17ff2253d17d570ae5fe40ce2de346c1860",
+  "notes": "Nouvel onglet Livrées : import du patron, aperçu à plat et 3D, couleur de base, logos en calques, zones protégées, export TGA vérifié + guide d'installation",
   "mac": {
-    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.0.9/Apexa-1.0.9-mac.zip",
-    "sha256": "c19c16d64207cbdb656a9a380c94dd878538a4ed2682189b38a584cc8ae0c8c6"
+    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.1.0/Apexa-1.1.0-mac.zip",
+    "sha256": "aaf01a597f6af8d9a9f5b5ea5f04546dd060da6bf6844ef072b540fa6c659d2e"
   }
 }

@@ -1,10 +1,10 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.1.0/Apexa.Setup.1.1.0.exe",
-  "sha256": "2b9a7a32fc828c32e38f6b7a6ea8d17ff2253d17d570ae5fe40ce2de346c1860",
-  "notes": "Nouvel onglet Livrées : import du patron, aperçu à plat et 3D, couleur de base, logos en calques, zones protégées, export TGA vérifié + guide d'installation",
+  "version": "1.2.0",
+  "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.2.0/Apexa.Setup.1.2.0.exe",
+  "sha256": "f81650377358af37b8003e5f92fa279887275051a1efab28e1c0890b618be982",
+  "notes": "Livrées : formes et motifs culturels en calques, palettes, générateur de designs (styles et thèmes japonais, art déco, grec, zellige), nom du pilote et drapeau. La vue 3D est retirée.",
   "mac": {
-    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.1.0/Apexa-1.1.0-mac.zip",
-    "sha256": "aaf01a597f6af8d9a9f5b5ea5f04546dd060da6bf6844ef072b540fa6c659d2e"
+    "url": "https://github.com/Matnel9/apexa-web/releases/download/v1.2.0/Apexa-1.2.0-mac.zip",
+    "sha256": "39be211ba571866b04079ce02f41e837818a655d6a2ba32a8348c6f75b47fbcc"
   }
 }
